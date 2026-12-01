@@ -50,7 +50,7 @@ if command -v opencode >/dev/null; then
   t "linux.sh --vps instala em HOME limpo" env -u XDG_CONFIG_HOME HOME="$H" PATH="$PATH" OCD_MODELOS_ENV=/dev/null bash "$RAIZ/instalar/linux.sh" --vps
   t "VPS: config sem Ollama"            nao grep -q ollama "$H/.config/opencode/opencode.jsonc"
   t "VPS: só openai/openrouter na lista (sem free, sem ollama)" bash -c "cd /tmp && ! HOME='$H' opencode --standalone models 2>/dev/null | grep -qvE '^(openai|openrouter)/'"
-  t "VPS: ocd.env com perfil local vazio" grep -qx 'OCD_PADRAO_LOCAL=' "$H/.config/opencode-distri/ocd.env"
+  t "VPS: ocd.env com perfil local vazio" grep -qx 'OCD_PADRAO_LOCAL=' "$H/.config/arckhe-opencode-distri/ocd.env"
 fi
 
 # 5. instalação real desta máquina (se já feita)

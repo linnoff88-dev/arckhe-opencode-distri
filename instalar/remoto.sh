@@ -12,4 +12,4 @@ RAIZ="$(cd "$(dirname "$0")/.." && pwd)"
 
 "${SSH[@]}" "$ALVO" 'command -v node >/dev/null || echo "aviso: sem node lá; vai pelo instalador oficial"; mkdir -p ~/opencode-distri'
 tar -C "$RAIZ" --exclude=.git -czf - . | "${SSH[@]}" "$ALVO" 'tar -C ~/opencode-distri -xzf -'
-"${SSH[@]}" "$ALVO" "bash ~/opencode-distri/instalar/linux.sh --vps $*"
+"${SSH[@]}" "$ALVO" "bash ~/arckhe-opencode-distri/instalar/linux.sh --vps $*"

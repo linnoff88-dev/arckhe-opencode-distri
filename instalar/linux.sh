@@ -61,7 +61,7 @@ fi
 # 4. ocd no PATH + preferências
 mkdir -p "$HOME/.local/bin" "$HOME/.config/opencode-distri"
 ln -sf "$RAIZ/bin/ocd" "$HOME/.local/bin/ocd"
-PREF="$HOME/.config/opencode-distri/ocd.env"
+PREF="$HOME/.config/arckhe-opencode-distri/ocd.env"
 if [[ ! -f "$PREF" ]]; then
   {
     echo "# preferências do ocd (opencode-distri). Gerado em $(date +%F)."
