@@ -33,12 +33,12 @@ img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}
 </style>
 </head>
 <body>
-<div class="hero"><h1>arckhe-opencode-distri</h1><p>🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)</p></div>
+<div class="hero"><h1>arckhe-opencode-distri</h1><p>🇧🇷 [Português](https://linnoff88-dev.github.io/arckhe-opencode-distri/guia/) · 🇺🇸 [English](https://linnoff88-dev.github.io/arckhe-opencode-distri/guia/) · 🇪🇸 [Español](https://linnoff88-dev.github.io/arckhe-opencode-distri/guia/)</p></div>
 <div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-opencode-distri/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-opencode-distri/guia/">Guia</a></div>
 <div class="wrap">
 <h1>opencode-distri</h1>
-<p><a href="capa/capa.png">![Seu agente em todo lugar</a>](https://linnoff88-dev.github.io/arckhe-opencode-distri/guia/)</p>
-<p><strong>🇧🇷 <a href="README.md">Português</a> · 🇺🇸 <a href="README.en.md">English</a> · 🇪🇸 <a href="README.es.md">Español</a></strong></p>
+<p><a href="https://linnoff88-dev.github.io/arckhe-opencode-distri/guia/">![Seu agente em todo lugar</a>](https://linnoff88-dev.github.io/arckhe-opencode-distri/guia/)</p>
+<p><strong>🇧🇷 <a href="https://linnoff88-dev.github.io/arckhe-opencode-distri/guia/">Português</a> · 🇺🇸 <a href="https://linnoff88-dev.github.io/arckhe-opencode-distri/guia/">English</a> · 🇪🇸 <a href="https://linnoff88-dev.github.io/arckhe-opencode-distri/guia/">Español</a></strong></p>
 <h2>O que é</h2>
 <p>Montar um agente de IA de novo em cada máquina cansa, e cada um acaba diferente do outro. O opencode-distri é um kit gratuito que instala o <strong>opencode</strong>, um agente de IA de código aberto, do mesmo jeito no seu computador, numa VPS e no Windows. O kit deixa só três motores possíveis: a sua <strong>assinatura do ChatGPT</strong>, o <strong>OpenRouter</strong> (pago por uso) e um <strong>modelo no seu próprio computador</strong> (Ollama). Todo o resto fica trancado, e o agente fica proibido de ler os arquivos de senha e chave mais comuns. Ele é feito para virar o motor dos seus robôs do Telegram e dos seus sistemas.</p>
 <h2>📖 Guia de uso</h2>
@@ -46,7 +46,7 @@ img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}
 <h2>Peça para a sua IA instalar com você</h2>
 <p>Abra o Claude Code ou o Codex no seu computador e cole:</p>
 <pre>
-Leia o kit &quot;opencode-distri&quot; em https://github.com/linnoff88-dev/arckhe-opencode-distri (README, PENDENCIAS.md e docs/).
+Leia o kit &quot;opencode-distri&quot; em https://github.com/linnoff88-dev/arckhe-opencode-distri (README, https://linnoff88-dev.github.io/arckhe-opencode-distri/guia/ e docs/).
 Quero ter o opencode igual em todas as minhas máquinas. Neste computador:
 1. Veja o sistema (Linux, Windows ou VPS), se já tenho Node, Ollama e placa de vídeo, e se já existe
    alguma configuração do opencode. Não mude nada ainda.
@@ -90,13 +90,13 @@ Quero ter o opencode igual em todas as minhas máquinas. Neste computador:
 <p>3. ⚙️ <strong>Conferir</strong>: <code>ocd doctor</code> (versão, config com trava, servidor compartilhado desligado, logins, modelos <code>opencode/*</code> bloqueados, modelo de cada perfil).</p>
 <p>4. ⚙️ <strong>Usar sem tela</strong>: <code>ocd run [-p assinatura|openrouter|local] [--auto] [--json] "pedido"</code> ou <code>echo "pedido" | ocd run</code>. Interativo: <code>opencode</code> (TUI) ou <code>opencode mini</code>.</p>
 <p>5. 🧠 <strong>Liberar um perfil pago/pesado</strong> (só com o OK de quem é dono da máquina e paga a conta, citado; no ARCKHÉ AI, o do Nei): <code>OCD_APROVADO_OPENROUTER="<o que foi aprovado>" ocd run -p openrouter …</code> · <code>OCD_APROVADO_LOCAL="<modelo e finalidade>" ocd run -p local …</code> (nesta máquina o perfil local entra pela <code>fila-vaga gpu</code>).</p>
-<p>6. 🤖 <strong>Motor nos sistemas</strong>: ver <a href="integracoes/README.md">integracoes/README.md</a> — estado de cada sistema e o teste de fumaça que vem antes.</p>
+<p>6. 🤖 <strong>Motor nos sistemas</strong>: ver <a href="integracoes/https://linnoff88-dev.github.io/arckhe-opencode-distri/guia/">integracoes/https://linnoff88-dev.github.io/arckhe-opencode-distri/guia/</a> — estado de cada sistema e o teste de fumaça que vem antes.</p>
 <p>7. ⚙️ <strong>Testar o kit</strong> (sem chamar modelo): <code>testes/rodar.sh</code> → <code>N ok, 0 falhas</code>.</p>
 <p>8. ⚙️ <strong>Atualizar o opencode</strong>: trocar <code>VERSAO_OPENCODE</code> em <code>instalar/linux.sh</code> (e <code>-Versao</code> no <code>windows.ps1</code>), rodar <code>testes/rodar.sh</code> e reinstalar.</p>
 <h2>Provedores sem censura</h2>
-<p>Quais modelos sem censura cabem nos perfis <code>local</code> e <code>openrouter</code>, e o que fica de fora (Venice, abliteration.ai): <a href="docs/PROVEDORES-SEM-CENSURA.md">docs/PROVEDORES-SEM-CENSURA.md</a>. Matéria base: <a href="https://linnoff88-dev.github.io/arckhe-opencode-distri/guia/">Provedores de IA sem censura</a>.</p>
+<p>Quais modelos sem censura cabem nos perfis <code>local</code> e <code>openrouter</code>, e o que fica de fora (Venice, abliteration.ai): <a href="https://linnoff88-dev.github.io/arckhe-opencode-distri/guia/">https://linnoff88-dev.github.io/arckhe-opencode-distri/guia/</a>. Matéria base: <a href="https://linnoff88-dev.github.io/arckhe-opencode-distri/guia/">Provedores de IA sem censura</a>.</p>
 <h2>O que falta</h2>
-<p><a href="PENDENCIAS.md">PENDENCIAS.md</a>: testes (pausados até o Nei liberar), runners do arckheccbot, openpcbotv3 e exb, perfis Venice e abliteration.ai.</p>
+<p><a href="https://linnoff88-dev.github.io/arckhe-opencode-distri/guia/">https://linnoff88-dev.github.io/arckhe-opencode-distri/guia/</a>: testes (pausados até o Nei liberar), runners do arckheccbot, openpcbotv3 e exb, perfis Venice e abliteration.ai.</p>
 <h2>Modelos</h2>
 <p>A ordem é: <code>OCD_MODELO_<PERFIL></code> (fixo) → <code>~/.config/arckhe/modelos.env</code> no nível <code>OCD_NIVEL</code> (<code>SUPER|TOPO|EXECUTOR|MENOR</code>) → <code>OCD_PADRAO_<PERFIL></code> em <code>~/.config/arckhe-opencode-distri/ocd.env</code>. Trocar o modelo de todos os sistemas continua sendo só no <code>modelos.env</code>.</p>
 <h2>Arquivos</h2>
@@ -105,10 +105,10 @@ Quero ter o opencode igual em todas as minhas máquinas. Neste computador:
 <tr><th>`config/opencode.jsonc.modelo`</th><th>config global (policies, permissions, providers) — `__OLLAMA_URL__` trocado na instalação</th></tr>
 <tr><th>`bin/ocd`, `bin/ocd.ps1`</th><th>porta única: `perfis`, `doctor`, `login`, `run`</th></tr>
 <tr><th>`instalar/linux.sh`, `instalar/windows.ps1`, `instalar/remoto.sh`</th><th>instaladores (idempotentes, fazem backup da config anterior)</th></tr>
-<tr><th>`integracoes/README.md`</th><th>onde o opencode entra em cada sistema</th></tr>
+<tr><th>`integracoes/https://linnoff88-dev.github.io/arckhe-opencode-distri/guia/`</th><th>onde o opencode entra em cada sistema</th></tr>
 <tr><th>`testes/rodar.sh`</th><th>testes sem modelo</th></tr>
-<tr><th>`docs/PROVEDORES-SEM-CENSURA.md`</th><th>modelos sem censura por perfil</th></tr>
-<tr><th>`PENDENCIAS.md`</th><th>o que falta, em ordem</th></tr>
+<tr><th>`https://linnoff88-dev.github.io/arckhe-opencode-distri/guia/`</th><th>modelos sem censura por perfil</th></tr>
+<tr><th>`https://linnoff88-dev.github.io/arckhe-opencode-distri/guia/`</th><th>o que falta, em ordem</th></tr>
 </table>
 <p>Versão: ver <code>VERSION</code> e <code>CHANGELOG.md</code>. opencode fixado em 2.4.2.</p>
 <h2>Self-learning</h2>

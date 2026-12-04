@@ -2,7 +2,7 @@
 
 [![Seu agente em todo lugar](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-opencode-distri/guia/)
 
-**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](https://linnoff88-dev.github.io/arckhe-opencode-distri/) · 🇪🇸 [Español](https://linnoff88-dev.github.io/arckhe-opencode-distri/)**
 
 ## O que é
 
@@ -17,7 +17,7 @@ Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckh
 Abra o Claude Code ou o Codex no seu computador e cole:
 
 ```
-Leia o kit "opencode-distri" em https://github.com/linnoff88-dev/arckhe-opencode-distri (README, PENDENCIAS.md e docs/).
+Leia o kit "opencode-distri" em https://github.com/linnoff88-dev/arckhe-opencode-distri (README, https://linnoff88-dev.github.io/arckhe-opencode-distri/ e docs/).
 Quero ter o opencode igual em todas as minhas máquinas. Neste computador:
 1. Veja o sistema (Linux, Windows ou VPS), se já tenho Node, Ollama e placa de vídeo, e se já existe
    alguma configuração do opencode. Não mude nada ainda.
@@ -71,11 +71,11 @@ Três caminhos de modelo, e só eles:
 
 ## Provedores sem censura
 
-Quais modelos sem censura cabem nos perfis `local` e `openrouter`, e o que fica de fora (Venice, abliteration.ai): [docs/PROVEDORES-SEM-CENSURA.md](docs/PROVEDORES-SEM-CENSURA.md). Matéria base: [Provedores de IA sem censura](https://linnoff88-dev.github.io/arckhe-opencode-distri/guia/).
+Quais modelos sem censura cabem nos perfis `local` e `openrouter`, e o que fica de fora (Venice, abliteration.ai): [https://linnoff88-dev.github.io/arckhe-opencode-distri/](https://linnoff88-dev.github.io/arckhe-opencode-distri/). Matéria base: [Provedores de IA sem censura](https://linnoff88-dev.github.io/arckhe-opencode-distri/guia/).
 
 ## O que falta
 
-[PENDENCIAS.md](PENDENCIAS.md): testes (pausados até o Nei liberar), runners do arckheccbot, openpcbotv3 e exb, perfis Venice e abliteration.ai.
+[https://linnoff88-dev.github.io/arckhe-opencode-distri/](https://linnoff88-dev.github.io/arckhe-opencode-distri/): testes (pausados até o Nei liberar), runners do arckheccbot, openpcbotv3 e exb, perfis Venice e abliteration.ai.
 
 ## Modelos
 
@@ -90,8 +90,8 @@ A ordem é: `OCD_MODELO_<PERFIL>` (fixo) → `~/.config/arckhe/modelos.env` no n
 | `instalar/linux.sh`, `instalar/windows.ps1`, `instalar/remoto.sh` | instaladores (idempotentes, fazem backup da config anterior) |
 | `integracoes/README.md` | onde o opencode entra em cada sistema |
 | `testes/rodar.sh` | testes sem modelo |
-| `docs/PROVEDORES-SEM-CENSURA.md` | modelos sem censura por perfil |
-| `PENDENCIAS.md` | o que falta, em ordem |
+| `https://linnoff88-dev.github.io/arckhe-opencode-distri/` | modelos sem censura por perfil |
+| `https://linnoff88-dev.github.io/arckhe-opencode-distri/` | o que falta, em ordem |
 
 Versão: ver `VERSION` e `CHANGELOG.md`. opencode fixado em 2.4.2.
 
