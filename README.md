@@ -90,8 +90,8 @@ A ordem é: `OCD_MODELO_<PERFIL>` (fixo) → `~/.config/arckhe/modelos.env` no n
 | `instalar/linux.sh`, `instalar/windows.ps1`, `instalar/remoto.sh` | instaladores (idempotentes, fazem backup da config anterior) |
 | `integracoes/README.md` | onde o opencode entra em cada sistema |
 | `testes/rodar.sh` | testes sem modelo |
-| `https://linnoff88-dev.github.io/arckhe-opencode-distri/` | modelos sem censura por perfil |
-| `https://linnoff88-dev.github.io/arckhe-opencode-distri/` | o que falta, em ordem |
+| `https://linnoff88-dev.github.io/arckhe-opencode-distri/ | modelos sem censura por perfil |
+| `https://linnoff88-dev.github.io/arckhe-opencode-distri/ | o que falta, em ordem |
 
 Versão: ver `VERSION` e `CHANGELOG.md`. opencode fixado em 2.4.2.
 
